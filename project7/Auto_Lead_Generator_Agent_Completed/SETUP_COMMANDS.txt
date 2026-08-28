@@ -1,0 +1,11 @@
+cd "Auto Lead Generator Agent"
+
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+# Create .env from .env.example and add your own credentials.
+
+streamlit run app.py

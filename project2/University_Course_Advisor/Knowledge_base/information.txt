@@ -1,0 +1,19 @@
+University Course Information
+
+Python:
+Python is a programming language used for software development, automation, data analysis, and artificial intelligence.
+
+LangChain:
+LangChain is a framework used to develop applications powered by language models.
+
+LangGraph:
+LangGraph is used to build stateful agent workflows and multi-agent applications.
+
+Streamlit:
+Streamlit is a Python framework for creating interactive web applications.
+
+Agentic AI:
+Agentic AI systems can reason about tasks, select tools, and execute multi-step workflows.
+
+RAG:
+Retrieval-Augmented Generation allows an AI system to retrieve relevant information from a knowledge base before generating an answer.
